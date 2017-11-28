@@ -10,7 +10,8 @@
  
 ![cuxddev](https://github.com/jp112sdl/SonoffDualShutterHMLOX/blob/master/Images/ccu2_cuxd_new.png)    
   
-Es wird anschließend in der WebUI ein Gerät namens "SonoffDualShutter" mit 16 Kanälen erzeugt. 
+Es wird anschließend in der WebUI ein Gerät namens "SonoffDualShutter" mit 16 Kanälen erzeugt.<br>
+Somit lassen sich mit einem CUxD Gerät bis zu 16 Sonoff Dual Rollladenaktoren einbinden.
 
 Nun in "Einstellungen" -> "Geräte" den ersten Kanal umbenennen, in den Namen, den man in der Sonoff-Konfiguration als Gerätenamen festgelegt hat (oder festlegen möchte). Hier z.B. "Rollladen Flur". 
 ![cuxddevname](https://github.com/jp112sdl/SonoffDualShutterHMLOX/blob/master/Images/ccu2_webui_geraete.png)    
