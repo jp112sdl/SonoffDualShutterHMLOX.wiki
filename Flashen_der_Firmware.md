@@ -30,4 +30,4 @@ Nach Beenden des Vorgangs, den Sonoff nicht sofort vom Adapter trennen!
 
 Der Flash-Vorgang war erfolgreich, wenn die blaue LED anfängt, schnell zu blinken.
 
-Jetzt kann der Sonoff vom FTDI-Adapter getrennt werden, sofern man nicht sofort die [Erstkonfiguration](https://github.com/jp112sdl/SonoffHMLOX/wiki/SonoffDualShutterHMLOX) durchführen möchte.
+Jetzt kann der Sonoff vom FTDI-Adapter getrennt werden, sofern man nicht sofort die [Erstkonfiguration](https://github.com/jp112sdl/SonoffHMLOX/wiki/SonoffDualShutterHMLOX/SonoffDual_Konfiguration) durchführen möchte.
