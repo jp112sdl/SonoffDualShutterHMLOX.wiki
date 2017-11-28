@@ -27,6 +27,6 @@ Auf der Konfigurationsseite sind folgende Angaben zu machen (je nach Modell und 
     - **UDP-Port**
 
 
-<br><br><br>_Links HomeMatic, rechts Loxone:_
+<br><br>_Links HomeMatic, rechts Loxone:_
 
 <img src="https://github.com/jp112sdl/SonoffDualShutterHMLOX/blob/master/Images/wm_hm.png" width="300"><img src="https://github.com/jp112sdl/SonoffDualShutterHMLOX/blob/master/Images/wm_lox.png" width="300">
