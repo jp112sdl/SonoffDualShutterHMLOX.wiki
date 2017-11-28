@@ -25,3 +25,6 @@ Anschließend klickt man auf "Einstellung" des Geräts/1.Kanals "Rollladen Flur.
 `BLIND|CMD_LONG` = `/usr/local/addons/cuxd/curl -s http://<ip>/set?cuxdlevel~3D$VALUE$`<br>
 `BLIND|CMD_STOP` = `/usr/local/addons/cuxd/curl -s http://<ip>/set?direction~3Dstop`<br>
 _`<ip>` ist durch die IP-Adresse des Sonoff Dual zu ersetzen_
+
+<br><br>Unter "Status und Bedienung" -> "Geräte" lässt sich nun der Rollladen steuern.
+![cuxddevname](https://github.com/jp112sdl/SonoffDualShutterHMLOX/blob/master/Images/ccu2_webui_geraetebedienung.png)    
