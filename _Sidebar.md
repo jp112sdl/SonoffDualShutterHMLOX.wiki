@@ -10,3 +10,4 @@
 - Einbindung ins Smarthome
   - [HomeMatic](Homematic)
   - [Loxone](Loxone)
+- [HTTP-Steuerkommandos](HTTP-Commands)
