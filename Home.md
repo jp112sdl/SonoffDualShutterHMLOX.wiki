@@ -1,5 +1,7 @@
 # Willkommen im SonoffDualShutterHMLOX Wiki!
 
+# HINWEIS: DAS WIKI BEFINDET SICH DERZEIT NOCH IM AUFBAU!
+
 ![Sonoff Product Picture](http://sonoff.itead.cc/images/dual2.jpg)
 
 ## Die Idee
