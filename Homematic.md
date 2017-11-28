@@ -1,7 +1,7 @@
 **Voraussetzungen:** 
   - installiertes CUxD-Addon auf der CCU
   - ein weiteres CUxD Gerät, das wie folgt erstellt wird:
-    - Typ = (40) System
+    - Typ = (40) 16 Kanal Universalsteuerung
     - Control = **Jalousie**
     - Name = SonoffDualShutter (oder ein beliebiger anderer Name)  
     - Seriennummer wird automatisch vergeben
