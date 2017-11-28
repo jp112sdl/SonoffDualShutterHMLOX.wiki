@@ -1,5 +1,4 @@
 ### [Startseite](Home)
-### Funktionsbeschreibung
 - Firmware auf den Sonoff Dual flashen
   - [Verbindung mit dem PC herstellen](FTDI)
   - [initiales Flashen der Firmware](Flashen_der_Firmware)
