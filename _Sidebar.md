@@ -10,4 +10,5 @@
 - Einbindung ins Smarthome
   - [HomeMatic](Homematic)
   - [Loxone](Loxone)
+  - [Nutzung ohne HM oder LOX Anbindung](NoHMLOX)
 - [HTTP-Steuerkommandos](HTTP-Commands)
