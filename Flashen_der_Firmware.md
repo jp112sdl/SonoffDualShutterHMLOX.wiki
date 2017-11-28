@@ -20,7 +20,7 @@ Wer den Code nicht selbst kompilieren möchte/kann, hat die Möglichkeit, die ne
 
 Nun den ESP Loader starten und den entsprechenden COM-Port sowie die Firmwaredatei auswählen.
 
-![Flasher1](https://github.com/jp112sdl/SonoffHMLOX/blob/master/Images/ESP_Flasher1.png)
+![Flasher1](https://github.com/jp112sdl/SonoffDualShutterHMLOX/blob/master/Images/ESP_Flasher1.png)
 
 Mit einen Klick auf den Button "Flash" wird der Flash-Vorgang gestartet.
 
