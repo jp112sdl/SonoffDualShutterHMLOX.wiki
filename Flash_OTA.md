@@ -2,7 +2,7 @@ Ist die Firmware einmalig via FTDI-Adapter geflasht, der Sonoff konfiguriert und
 
 Man ruft lediglich die Seite 
 
-http://\<ip\>/update 
+`http://\<ip\>/update`
 
 auf, wählt dort die heruntergeladene Firmware aus ("Datei auswählen") und klickt auf den Update-Button.
 
