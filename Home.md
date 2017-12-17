@@ -11,3 +11,8 @@ Die Firma [Itead](https://www.itead.cc) bietet zu einem unschlagbar günstigen P
 Da ich auch vom Loxone-Smarthomesystem begeistert bin, ist auch die Unterstützung dieses Systems in die Firmware mit eingeflossen.
 
 Folgende Funktionen ([Link](https://github.com/jp112sdl/SonoffHMLOX/wiki/Funktionsübersicht)) stehen zur Verfügung.
+
+
+Unterstützung weiterer Modelle:
+- eine Firmware für den Sonoff Switch / S20 / Touch / SV / POW gibts [hier](https://github.com/jp112sdl/SonoffHMLOX) 
+- eine Firmware für den Sonoff Dual / HVIO (als Schalt-Aktor) gibts [hier](https://github.com/jp112sdl/SonoffDualHVIOHMLOX) 
