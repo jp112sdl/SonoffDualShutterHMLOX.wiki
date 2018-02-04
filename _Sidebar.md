@@ -1,7 +1,9 @@
 ### [Startseite](Home)
-- Firmware auf den Sonoff Dual flashen
-  - [Verbindung mit dem PC herstellen](FTDI)
-  - [initiales Flashen der Firmware](Flashen_der_Firmware)
+- Verbindung mit dem PC herstellen
+  - [Sonoff Dual](FTDI)
+  - [Sonoff Dual R2](DualR2_FTDI)
+  - [HVIO](HVIO_FTDI)
+- [initiales Flashen der Firmware](Flashen_der_Firmware)
 - [Updates Over-the-air](Flash_OTA)
 - [(Erst-)Konfiguration WLAN](SonoffDual_Konfiguration)
 - Konfiguration
