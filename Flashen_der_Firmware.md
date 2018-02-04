@@ -1,4 +1,4 @@
-### Flashen des Sonoff Devices
+### Flashen
 
 Zum Einspielen der Firmware auf das Sonoff-Gerät, ist ein FTDI-Adapter erforderlich.
 Diesen gibt es bspw. bei [Amazon](https://www.amazon.de/FT232RL-FTDI-USB-auf-TTL-Serienadapter-Arduino/dp/B00HSXDGOE)
