@@ -11,11 +11,16 @@ Wer den Code nicht selbst kompilieren möchte/kann, hat die Möglichkeit, die ne
 
 **Vorbereitungen:**
   - FTDI-Adapter noch **nicht** mit dem PC verbinden
-  - Sonoff mit dem FTDI-Adapter verbinden (siehe [hier](FTDI))
-  - Sonoff in den Flash-Modus versetzen
-    - `GPIO 0`-Taster gedrückt halten, bzw. `GPIO 0 / GND`-Brücke herstellen
-    - FTDI-Adapter mit dem USB-Port des PC verbinden
-    - Taster loslassen, bzw. `GPIO 0 / GND`-Brücke trennen
+  - Sonoff/HVIO mit dem FTDI-Adapter verbinden (siehe [hier](FTDI))
+  - Gerät in den Flash-Modus versetzen
+    - Sonoff:
+      - `GPIO 0`-Taster gedrückt halten, bzw. `GPIO 0 / GND`-Brücke herstellen
+      - FTDI-Adapter mit dem USB-Port des PC verbinden
+      - Taster loslassen, bzw. `GPIO 0 / GND`-Brücke trennen
+    - HVIO:
+      - "Flash"-Pads auf der Platine miteinander verbinden
+      -  FTDI-Adapter mit dem USB-Port des PC verbinden
+      - "Flash"-Pads _können_ wieder getrennt werden
   - COM-Port des FTDI-Adapter im Windows-Gerätemanager notieren (oder merken :))
 
 Nun den ESP Loader starten und den entsprechenden COM-Port sowie die Firmwaredatei auswählen.
