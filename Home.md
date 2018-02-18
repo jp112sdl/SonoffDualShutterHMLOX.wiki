@@ -12,7 +12,7 @@ Da ich auch vom Loxone-Smarthomesystem begeistert bin, ist auch die Unterstützu
 
 Folgende Funktionen ([Link](https://github.com/jp112sdl/SonoffHMLOX/wiki/Funktionsübersicht)) stehen zur Verfügung.
 
-### ACHTUNG: Es gibt keinen Interlock. Das heißt: Sollte ein Relais für eine Richtung mal "kleben"/festhängen und es wird die Gegenrichtung ausgelöst, sind beide Ausgänge spannungsführend, was den Rollladenmotor zerstören kann!
+### ACHTUNG: Es gibt keinen Interlock. Das heißt: Sollte ein Relais für eine Richtung mal "kleben"/festhängen und es wird die Gegenrichtung ausgelöst, sind beide Ausgänge spannungsführend, was den Rollladenmotor zerstören kann! Um dies zu verhindern empfiehlt sich der Einsatz eines Trennrelais [[Link]](https://www.jalousiescout.de/Rolladensteuerung/Trennrelais/Jarolift-Trennrelais-TDR2C.html?gclid=EAIaIQobChMI1abh5Zyw2QIVrp3tCh3N9wQHEAQYASABEgLqEfD_BwE). 
 
 Unterstützung weiterer Modelle:
 - eine Firmware für den Sonoff Switch / S20 / Touch / SV / POW gibts [hier](https://github.com/jp112sdl/SonoffHMLOX) 
